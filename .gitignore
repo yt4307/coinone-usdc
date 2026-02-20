@@ -1,0 +1,26 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Runtime data
+logs/
+state/
+
+# Build outputs
+dist/
+
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# OS / tooling noise
+.DS_Store
+Thumbs.db
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor settings
+.vscode/

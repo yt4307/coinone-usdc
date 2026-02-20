@@ -1,0 +1,11 @@
+/home/yt4307/bots/coinone-usdc/logs/bot.log {
+  su yt4307 yt4307
+  daily
+  rotate 14
+  compress
+  delaycompress
+  missingok
+  notifempty
+  copytruncate
+  create 0644 yt4307 yt4307
+}
